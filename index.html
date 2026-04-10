@@ -79,11 +79,27 @@
                     <a class="nav-link" href="#contact">Contact</a>
                 </nav>
 
-                <!-- Mobile hamburger (visual only for now) -->
-                <div class="md:hidden">
-                    <span class="material-symbols-outlined">menu</span>
-                </div>
+                <!-- Mobile hamburger -->
+                <button id="mobile-nav-toggle"
+                    class="md:hidden inline-flex items-center justify-center rounded-apple-full p-2 text-white/80 hover:text-white hover:bg-white/5 active:scale-95 transition"
+                    type="button" aria-label="Open menu" aria-controls="mobile-nav-menu" aria-expanded="false">
+                    <span class="material-symbols-outlined text-[28px] leading-none">menu</span>
+                </button>
             </div>
+
+            <!-- Mobile menu panel -->
+            <nav id="mobile-nav-menu"
+                class="md:hidden overflow-hidden opacity-0 max-h-0 pointer-events-none transition-[max-height,opacity] duration-300 ease-out"
+                aria-label="Mobile navigation">
+                <div class="mt-4 rounded-apple-lg border border-border-dark/60 bg-surface-dark/60 backdrop-blur-xl p-3">
+                    <a class="block rounded-apple-lg px-4 py-3 text-sm font-medium text-white/80 hover:text-white hover:bg-white/5 transition"
+                        href="#expertise">About</a>
+                    <a class="block rounded-apple-lg px-4 py-3 text-sm font-medium text-white/80 hover:text-white hover:bg-white/5 transition"
+                        href="#projects">Projects</a>
+                    <a class="block rounded-apple-lg px-4 py-3 text-sm font-medium text-white/80 hover:text-white hover:bg-white/5 transition"
+                        href="#contact">Contact</a>
+                </div>
+            </nav>
         </header>
 
         <main class="flex-1">
@@ -113,7 +129,8 @@
             <!-- ════════════════════════════════════
              EXPERTISE
              ════════════════════════════════════ -->
-            <section class="px-6 py-24 md:px-20 bg-[#000000] flex justify-center" id="expertise">
+            <section class="px-6 py-24 md:px-20 bg-[#000000] flex justify-center scroll-mt-24 md:scroll-mt-0"
+                id="expertise">
                 <div class="max-w-[1200px] w-full">
                     <div class="flex flex-col gap-16">
                         <div class="flex flex-col gap-4 text-center items-center">
@@ -175,7 +192,7 @@
             <!-- ════════════════════════════════════
              PROJECTS  (rendered by main.js)
              ════════════════════════════════════ -->
-            <section class="px-6 py-24 md:px-20 overflow-hidden" id="projects">
+            <section class="px-6 py-24 md:px-20 overflow-hidden scroll-mt-24 md:scroll-mt-0" id="projects">
                 <div class="max-w-[1200px] mx-auto w-full">
                     <div class="flex flex-col md:flex-row items-baseline justify-between mb-12 gap-4">
                         <div class="flex flex-col gap-2">
@@ -193,7 +210,7 @@
         <!-- ════════════════════════════════════════
          FOOTER / CONTACT
          ════════════════════════════════════════ -->
-        <footer class="px-6 py-32 md:px-20 bg-background-dark border-t border-border-dark flex justify-center"
+        <footer class="px-6 py-32 md:px-20 bg-background-dark border-t border-border-dark flex justify-center scroll-mt-24 md:scroll-mt-0"
             id="contact">
             <div class="max-w-[1200px] w-full text-center">
                 <div class="flex flex-col gap-12">

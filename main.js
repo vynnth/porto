@@ -91,5 +91,55 @@ function renderProjects() {
         .join("");
 }
 
+// ─── Mobile Nav Toggle ──────────────────────
+function initMobileNav() {
+    const toggle = document.getElementById("mobile-nav-toggle");
+    const menu = document.getElementById("mobile-nav-menu");
+    if (!toggle || !menu) return;
+
+    const openMenu = () => {
+        toggle.setAttribute("aria-expanded", "true");
+        toggle.setAttribute("aria-label", "Close menu");
+        menu.classList.remove("opacity-0", "max-h-0", "pointer-events-none");
+        menu.classList.add("opacity-100", "max-h-96");
+    };
+
+    const closeMenu = () => {
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Open menu");
+        menu.classList.remove("opacity-100", "max-h-96");
+        menu.classList.add("opacity-0", "max-h-0", "pointer-events-none");
+    };
+
+    const isOpen = () => toggle.getAttribute("aria-expanded") === "true";
+
+    toggle.addEventListener("click", (e) => {
+        e.preventDefault();
+        if (isOpen()) closeMenu();
+        else openMenu();
+    });
+
+    // Close after tapping a menu link
+    menu.addEventListener("click", (e) => {
+        const link = e.target?.closest?.("a[href^='#']");
+        if (link) closeMenu();
+    });
+
+    // Close on outside click
+    document.addEventListener("click", (e) => {
+        if (!isOpen()) return;
+        if (toggle.contains(e.target) || menu.contains(e.target)) return;
+        closeMenu();
+    });
+
+    // Close on Escape
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && isOpen()) closeMenu();
+    });
+}
+
 // ─── Initialise ─────────────────────────────
-document.addEventListener("DOMContentLoaded", renderProjects);
+document.addEventListener("DOMContentLoaded", () => {
+    renderProjects();
+    initMobileNav();
+});
