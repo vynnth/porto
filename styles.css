@@ -1,0 +1,31 @@
+/* ============================================
+   Vynth Portfolio - Custom Styles
+   Non-Tailwind CSS (pure CSS components)
+   ============================================ */
+
+/* ---------- Glass Effect Card ---------- */
+.apple-glass {
+    background: rgba(28, 28, 30, 0.7);
+    backdrop-filter: saturate(180%) blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ---------- Elevated Card ---------- */
+.apple-card {
+    background: #1c1c1e;
+    transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1),
+                box-shadow 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.apple-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* ---------- Hide Scrollbar ---------- */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

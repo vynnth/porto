@@ -1,0 +1,236 @@
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Refined Minimalist Portfolio - Roblox Developer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#0071e3", // Apple-style Blue
+                        "background-dark": "#000000",
+                        "surface-dark": "#1c1c1e",
+                        "border-dark": "#38383a"
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif"],
+                    },
+                    borderRadius: {
+                        'apple': '20px',
+                        'apple-lg': '28px',
+                        'apple-full': '9999px'
+                    },
+                    screens: {
+                        'lg-max': {'max': '1100px'},
+                    }
+                }
+            }
+        };
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-background-dark text-white font-sans antialiased;
+            }
+        }
+        .apple-glass {
+            background: rgba(28, 28, 30, 0.7);
+            backdrop-filter: saturate(180%) blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .apple-card {
+            background: #1c1c1e;
+            transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+        .apple-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+        .apple-button-primary {
+            @apply bg-white text-black px-8 py-3 rounded-apple-full font-semibold transition-all hover:bg-gray-200 active:scale-95 text-sm;
+        }
+        .apple-button-secondary {
+            @apply bg-surface-dark border border-border-dark text-white px-8 py-3 rounded-apple-full font-semibold transition-all hover:bg-white/10 active:scale-95 text-sm;
+        }
+        .nav-link {
+            @apply text-white/60 hover:text-white transition-colors text-sm font-medium;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="selection:bg-primary/30 selection:text-white" id="top">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-50 w-full bg-background-dark/80 backdrop-blur-xl px-6 md:px-20 py-4">
+<div class="mx-auto flex max-w-[1200px] items-center justify-between">
+<a class="flex items-center gap-3 hover:opacity-80 transition-opacity" href="#top">
+<span class="material-symbols-outlined text-2xl font-light">terminal</span>
+<h2 class="text-lg font-semibold tracking-tight">Vynth</h2>
+</a>
+<nav class="hidden md:flex items-center gap-10">
+<a class="nav-link" href="#expertise">About</a>
+<a class="nav-link" href="#projects">Projects</a>
+<a class="nav-link" href="#contact">Contact</a>
+</nav>
+<div class="md:hidden">
+<span class="material-symbols-outlined">menu</span>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<section class="relative px-6 py-32 md:py-48 flex justify-center overflow-hidden">
+<div class="max-w-[800px] w-full text-center flex flex-col items-center gap-10">
+<div class="flex flex-col gap-6">
+<span class="text-primary font-semibold tracking-wide text-sm">Available for Commissions</span>
+<h1 class="text-6xl md:text-8xl font-bold leading-[1.05] tracking-tight">I'm Vynth.<br/>A Roblox Scripter</h1>
+<p class="text-white/60 text-xl md:text-2xl max-w-2xl mx-auto leading-relaxed font-normal">Intermediate scripter that prioritizes scalability, quality, and performance of code, environment, and system.</p>
+</div>
+<div class="flex flex-wrap gap-4 justify-center">
+<a class="apple-button-primary inline-block" href="#projects">View My Work</a>
+<a class="apple-button-secondary inline-block" href="#contact">Get In Touch</a>
+</div>
+</div>
+</section>
+<section class="px-6 py-24 md:px-20 bg-[#000000] flex justify-center" id="expertise">
+<div class="max-w-[1200px] w-full">
+<div class="flex flex-col gap-16">
+<div class="flex flex-col gap-4 text-center items-center">
+<h2 class="text-4xl md:text-5xl font-bold tracking-tight">Expertise</h2>
+<p class="text-white/50 text-lg max-w-xl">The reasons why you can consider me as your next scripter</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-[1fr_1.5fr] min-[1100px]:grid-cols-2 gap-8">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 min-[1100px]:grid-cols-2 gap-6">
+<div class="p-8 rounded-apple-lg apple-card border border-border-dark/50 flex flex-col justify-center text-center aspect-square lg:aspect-auto min-[1100px]:aspect-square">
+<div class="text-5xl font-bold text-white mb-2">2M+</div>
+<div class="text-xs text-white/40 uppercase tracking-widest font-semibold">VISITS CONTRIBUTED</div>
+</div>
+<div class="p-8 rounded-apple-lg apple-card border border-border-dark/50 flex flex-col justify-center text-center aspect-square lg:aspect-auto min-[1100px]:aspect-square">
+<div class="text-5xl font-bold text-white mb-2">30+</div>
+<div class="text-xs text-white/40 uppercase tracking-widest font-semibold">COMMISSIONS CLOSED</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex flex-col gap-3 p-8 apple-glass rounded-apple-lg">
+<span class="material-symbols-outlined text-primary text-3xl">code</span>
+<h3 class="font-bold text-lg">3 Years Of Exp</h3>
+<p class="text-sm text-white/50">Proven skill since the last 3 years, building ...</p>
+</div>
+<div class="flex flex-col gap-3 p-8 apple-glass rounded-apple-lg">
+<span class="material-symbols-outlined text-primary text-3xl">science</span>
+<h3 class="font-bold text-lg">High-Quality</h3>
+<p class="text-sm text-white/50">Custom IK solvers, projectile math, and vehicle controllers.</p>
+</div>
+<div class="flex flex-col gap-3 p-8 apple-glass rounded-apple-lg">
+<span class="material-symbols-outlined text-primary text-3xl">database</span>
+<h3 class="font-bold text-lg">Clean Codebase</h3>
+<p class="text-sm text-white/50">Optimized DataStore2 usage and external API integration.</p>
+</div>
+<div class="flex flex-col gap-3 p-8 apple-glass rounded-apple-lg">
+<span class="material-symbols-outlined text-primary text-3xl">dashboard_customize</span>
+<h3 class="font-bold text-lg">Easy Communication</h3>
+<p class="text-sm text-white/50">Responsive Fusion layouts and custom interactive components.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="px-6 py-24 md:px-20 overflow-hidden" id="projects">
+<div class="max-w-[1200px] mx-auto w-full">
+<div class="flex flex-col md:flex-row items-baseline justify-between mb-12 gap-4">
+<div class="flex flex-col gap-2">
+<h2 class="text-4xl font-bold tracking-tight">Selected Works</h2>
+<p class="text-white/50">A showcase of high-fidelity projects and experiments.</p>
+</div>
+</div>
+<div class="flex gap-8 overflow-x-auto no-scrollbar pb-12">
+<a class="apple-card rounded-apple-lg overflow-hidden group w-[320px] md:w-[380px] flex-shrink-0" href="#">
+<div class="relative h-64 overflow-hidden bg-surface-dark">
+<img alt="Frontier Survival" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACufAOZ1OKG-wewY_L3mA8kbl5Y8qg7tCj6LldGyKJmPYMzHaaHaWPMHkQIQAcmXceBZfFMC2msVmP4NDVyZF7s-B5pLqbUBrLuJKpHe7siMDD9AnSvedjBAadREB_DXDsSg3B90KmVX5ZCtX-Vbffg_xtudTyhKjPnthPYC-w2dK98ds5e5LxqQ7YLE4hDsoTr4BapbI4YkT7UADzAKNFukCx70WE8jqoVn-3WtlEG5F7AnejFg_ZCe52glNikAS1LpB6CzbooNk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-6 left-6 flex gap-2">
+<span class="bg-white/10 backdrop-blur-md text-white text-[10px] font-bold px-3 py-1 rounded-apple-full border border-white/10 uppercase tracking-wider">1M+ VISITS</span>
+</div>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold mb-3">Frontier Survival</h3>
+<p class="text-white/50 text-sm mb-8 leading-relaxed">Developing volumetric lighting and state-based hunger systems for massive player counts.</p>
+<div class="flex items-center gap-2 text-white font-semibold text-sm group-hover:text-primary transition-colors">
+                                    Play Experience
+                                    <span class="material-symbols-outlined text-lg">arrow_outward</span>
+</div>
+</div>
+</a>
+<a class="apple-card rounded-apple-lg overflow-hidden group w-[320px] md:w-[380px] flex-shrink-0" href="#">
+<div class="relative h-64 overflow-hidden bg-surface-dark">
+<img alt="Quantum Suite" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIYU0zHjNl3yhqOZ4yBxRmrwCggPIJcqhK2TTIoorAQyROaDvV6f8jOzlAgBRyg2ljG3AryXYAqy5Jsb_5zX0jZcOCxz-7IU0mlU99CAQiK-k-wmEqibk9Dy5NaXNokCOFHGXD89rbgg7V1pgV0cgnudch5FI-vddEm-e-6asJgYnnfEbDOMZG5VYaPwIT1W9C8vmyE4k4h1Hf_cdXf_1zV0BIvLWgftUOkdcy8TFQvbjePDVbGHNTIepr-Xj6VW3yXI9oSoe9edo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-6 left-6 flex gap-2">
+<span class="bg-white/10 backdrop-blur-md text-white text-[10px] font-bold px-3 py-1 rounded-apple-full border border-white/10 uppercase tracking-wider">500K+ VISITS</span>
+</div>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold mb-3">Quantum Suite</h3>
+<p class="text-white/50 text-sm mb-8 leading-relaxed">Advanced admin toolset featuring real-time data visualization and anti-cheat packet verification.</p>
+<div class="flex items-center gap-2 text-white font-semibold text-sm group-hover:text-primary transition-colors">
+                                    Play Experience
+                                    <span class="material-symbols-outlined text-lg">arrow_outward</span>
+</div>
+</div>
+</a>
+<a class="apple-card rounded-apple-lg overflow-hidden group w-[320px] md:w-[380px] flex-shrink-0" href="#">
+<div class="relative h-64 overflow-hidden bg-surface-dark">
+<img alt="Modern Shop Engine" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-favYbADTnaxl_wZPSTKWeKfL68LS_do93fCzXYuf9Mf-kJ-mX-aPB6pEpXw0r46j0RCIcRQtjm1ej1g-yCSk0YQk2FkpwFRG3l5vJQRtkXlrj3lkAAFnQaednQtXoyG7bmXykjDVDQGgBjOjRn9IYNmknajgh3ZzP6PEe0bDr6nXlrVuibNZsIkn_5dcrGq2_JVON4JoGVLiRStjaxAA3jEXmhuYSiTVFHiD3bLX11eGDSkTIPlzZMrAQ2P5h3mzz1sxWhV9J4Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-6 left-6 flex gap-2">
+<span class="bg-white/10 backdrop-blur-md text-white text-[10px] font-bold px-3 py-1 rounded-apple-full border border-white/10 uppercase tracking-wider">250K+ VISITS</span>
+</div>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold mb-3">Modern Shop Engine</h3>
+<p class="text-white/50 text-sm mb-8 leading-relaxed">Completely reactive UI system with dynamic list sorting and buttery smooth animated transitions.</p>
+<div class="flex items-center gap-2 text-white font-semibold text-sm group-hover:text-primary transition-colors">
+                                    Play Experience
+                                    <span class="material-symbols-outlined text-lg">arrow_outward</span>
+</div>
+</div>
+</a>
+</div>
+</div>
+</section>
+<footer class="px-6 py-32 md:px-20 bg-background-dark border-t border-border-dark flex justify-center" id="contact">
+<div class="max-w-[1200px] w-full text-center">
+<div class="flex flex-col gap-12">
+<div class="flex flex-col gap-6 items-center">
+<h2 class="text-5xl md:text-7xl font-bold tracking-tight">Ready to build?</h2>
+<p class="text-white/40 max-w-lg text-lg">You don't have to wait forever. Just connect with me and get your project scripted by a pro :)</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="group flex items-center gap-4 bg-surface-dark border border-border-dark px-8 py-5 rounded-apple-lg transition-all hover:bg-white/5" href="#">
+<span class="material-symbols-outlined text-2xl">chat</span>
+<span class="text-sm font-semibold">Discord</span>
+</a>
+<a class="group flex items-center gap-4 bg-surface-dark border border-border-dark px-8 py-5 rounded-apple-lg transition-all hover:bg-white/5" href="#">
+<span class="material-symbols-outlined text-2xl">videogame_asset</span>
+<span class="text-sm font-semibold">Roblox</span>
+</a>
+</div>
+<div class="mt-20 pt-10 border-t border-border-dark/30 flex flex-col items-center gap-4">
+<p class="text-white/30 text-xs font-medium uppercase tracking-widest">© 2026 vynth</p>
+<p class="text-white/30 text-xs font-medium leading-relaxed max-w-md">“Vynth” is my online alias used for development and does not represent a registered brand.</p>
+</div>
+</div>
+</div>
+</footer>
+</main>
+</div>
+</body></html>
